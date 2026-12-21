@@ -12,6 +12,6 @@ Senior engineer at [Trade Republic](https://github.com/traderepublic). On the si
 
 **Writing**
 
-- **[leocardz.com/articles](https://leocardz.com/articles)** Engineering deep dives, EN + PT.
+- **[leocardz.com/articles](https://leocardz.com/articles)** Engineering deep dives.
 
 Contact: [leo@leocardz.com](mailto:leo@leocardz.com) · [PGP](https://leocardz.com/contact/leonardo-cardoso-public-pgp.asc)
